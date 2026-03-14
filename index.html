@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge PDF - Premium PDF Merger By vishal Shukla</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons for modern sleek icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="ph ph-files"></i>
+                <h1>Merge<span>PDF</span></h1>
+            </div>
+            <p>Combine multiple PDFs into a single document effortlessly.</p>
+        </header>
+
+        <section class="upload-section">
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-zone-content">
+                    <div class="icon-container">
+                        <i class="ph ph-upload-simple"></i>
+                    </div>
+                    <h2>Drag & Drop your PDFs here</h2>
+                    <p>or</p>
+                    <button class="btn-outline" id="browseBtn">Browse Files</button>
+                    <input type="file" id="fileInput" multiple accept=".pdf" hidden>
+                </div>
+            </div>
+        </section>
+
+        <section class="files-section">
+            <div class="files-header">
+                <h3>Selected Files <span id="fileCount">(0)</span></h3>
+                <button class="btn-text" id="clearAllBtn" style="display: none;">Clear All</button>
+            </div>
+
+            <ul class="file-list" id="fileList">
+                <!-- Example of a file item (Hidden by default, shown via JS) -->
+                <!-- 
+                <li class="file-item">
+                    <i class="ph-fill ph-file-pdf file-icon"></i>
+                    <div class="file-details">
+                        <span class="file-name">document-1.pdf</span>
+                        <span class="file-size">1.2 MB</span>
+                    </div>
+                    <button class="remove-btn" title="Remove"><i class="ph ph-x"></i></button>
+                    <i class="ph ph-list drag-handle" title="Drag to reorder"></i>
+                </li> 
+                -->
+                <li class="empty-state" id="emptyState">
+                    No files selected yet.
+                </li>
+            </ul>
+        </section>
+
+        <footer class="app-footer">
+            <button class="btn-primary" id="mergeBtn" disabled>
+                <span>Merge PDFs</span>
+                <i class="ph-bold ph-arrow-right"></i>
+            </button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
